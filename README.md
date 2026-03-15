@@ -1,5 +1,35 @@
-## Hi there 👋
+# Hey! I'm Krisha 👋
 
+### 🚀 Frontend Developer  
+🎓 Currently doing B.Tech in Computer Science (AI & ML)
+
+---
+
+## 👩‍💻 About Me
+
+- 🌱 Learning Web Development
+- 💻 Interested in Frontend & Programming
+- 📚 Practicing DSA and Python
+- 🎯 Goal: Become a skilled developer
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git
+- GitHub
+- VS Code
+- DSA
+
+---
+
+## 🔗 Connect with me
+
+LinkedIn: (https://www.linkedin.com/in/krisha-jogiya-417a28386/)
 <!--
 **krishajogiya2512/krishajogiya2512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
