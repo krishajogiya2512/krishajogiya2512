@@ -21,9 +21,9 @@
 - JavaScript
 - Python
 - Git
-- GitHub
-- VS Code
-- DSA
+- Github
+- Python
+- DSA (python)
 
 ---
 
